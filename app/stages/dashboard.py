@@ -240,3 +240,4 @@ async def fetch(analysis_id: str) -> DashboardPayload:
             "competitor_diff": COMPETITOR_DIFF_CYPHER.strip(),
         },
     )
+# chore: note 2026-12-07T22:44:53
