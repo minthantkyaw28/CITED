@@ -18,3 +18,4 @@ function Input({ className, type, ...props }: React.ComponentProps<"input">) {
 }
 
 export { Input }
+// chore: note 2026-12-08T03:01:13
