@@ -178,3 +178,4 @@ module.exports = {
 ```
 
 Reference: https://nextjs.org/docs/app/building-your-application/upgrading/from-webpack-to-turbopack
+<!-- chore: note 2026-12-11T06:39:03 -->
