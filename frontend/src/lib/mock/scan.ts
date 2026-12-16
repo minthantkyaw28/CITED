@@ -16,3 +16,4 @@ export const scanPhases: ScanPhase[] = [
 ];
 
 export const SCAN_REDIRECT_MS = 5200;
+// chore: note 2026-12-16T04:15:54
