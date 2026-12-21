@@ -174,4 +174,3 @@ export default function CompetitorsPage() {
     </Suspense>
   );
 }
-// chore: note 2026-12-16T06:38:21
