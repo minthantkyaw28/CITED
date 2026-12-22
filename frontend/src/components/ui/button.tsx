@@ -56,4 +56,3 @@ function Button({
 }
 
 export { Button, buttonVariants }
-// chore: note 2026-12-14T04:26:16
